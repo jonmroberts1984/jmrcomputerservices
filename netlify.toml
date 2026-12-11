@@ -1,0 +1,29 @@
+# Netlify configuration for jmrcomputerservices.ca
+# Plain static site: no build step, files are served from the repo root.
+
+[build]
+  publish = "."
+
+# Security headers (matches what the live site was sending)
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Old URLs from the previous site
+[[redirects]]
+  from = "/send-mail.php"
+  to = "/#contact"
+  status = 301
+
+[[redirects]]
+  from = "/index.php"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-admin/*"
+  to = "/"
+  status = 301

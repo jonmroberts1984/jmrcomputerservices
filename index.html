@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>JMR Computer Services | Computer Repair & IT Support, Ladysmith to Victoria BC</title>
+<meta name="description" content="Honest, reliable local IT support from Ladysmith to Victoria, BC. Virus removal, data recovery, cyber security, cloud setup and more. $70/hr, no callout fee, no fix no fee."/>
+<link rel="icon" type="image/svg+xml" href="images/logo.svg"/>
+<meta property="og:title" content="JMR Computer Services"/>
+<meta property="og:description" content="Honest, reliable local IT support from Ladysmith to Victoria, BC."/>
+<meta property="og:image" content="https://www.jmrcomputerservices.ca/images/logo-full.jpg"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo"><img src="images/logo.svg" alt="JMR Computer Services"/></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+    </ul>
+    <button class="hamburger" onclick="document.querySelector('.mobile-menu').classList.toggle('open')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="#about" onclick="document.querySelector('.mobile-menu').classList.remove('open')">About</a>
+  <a href="#services" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Services</a>
+  <a href="#testimonials" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Reviews</a>
+  <a href="#faq" onclick="document.querySelector('.mobile-menu').classList.remove('open')">FAQ</a>
+  <a href="#contact" class="m-cta" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Get in Touch</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-eyebrow">Serving Ladysmith to Victoria</div>
+      <h1>Honest.<br/>Reliable.<br/><em>Support.</em></h1>
+      <p class="hero-sub">From virus removal to cyber security, data recovery to cloud setup — JMR is your trusted local IT specialist with over 20 years of hands-on experience.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Book a Visit</a>
+        <a href="#services" class="btn-outline">View Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill"><div class="big">20+</div><div class="lbl">Years Experience<br/>UK & Canada</div></div>
+        <div class="stat-pill accent"><div class="big">No Fix</div><div class="lbl">No Fee · No Callout</div></div>
+        <div class="stat-pill"><div class="big">$70</div><div class="lbl">Per hour, flat rate<br/>no surprises</div></div>
+      </div>
+    </div>
+    <div class="dash-panel">
+      <div class="dash-header">
+        <span class="dash-title">System Health Report</span>
+        <span class="dash-live"><span class="dash-live-dot"></span> Live</span>
+      </div>
+      <div class="dash-score">
+        <svg class="score-ring" viewBox="0 0 46 46">
+          <circle cx="23" cy="23" r="19" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="3.5"/>
+          <circle cx="23" cy="23" r="19" fill="none" stroke="#4ade80" stroke-width="3.5"
+            stroke-dasharray="119.4" stroke-dashoffset="17.9" stroke-linecap="round"
+            transform="rotate(-90 23 23)"/>
+          <text x="23" y="27" text-anchor="middle" font-size="10" font-weight="800" fill="#4ade80" font-family="Poppins,sans-serif">85</text>
+        </svg>
+        <div>
+          <div class="score-num">85<span style="font-size:.8rem;color:rgba(255,255,255,.35)">/100</span></div>
+          <div class="score-label">Security Score</div>
+          <div class="score-badge">✓ Good — improvable</div>
+        </div>
+      </div>
+      <div class="dash-metrics">
+        <div class="metric"><div class="metric-top"><span class="metric-name">🛡️ Antivirus Protection</span><span class="metric-val" style="color:#4ade80">Active</span></div><div class="metric-bar"><div class="metric-fill" style="--w:92%;width:0;background:linear-gradient(90deg,#4ade80,#22c55e)"></div></div></div>
+        <div class="metric"><div class="metric-top"><span class="metric-name">🔄 OS Updates</span><span class="metric-val" style="color:var(--amber)">Pending</span></div><div class="metric-bar"><div class="metric-fill" style="--w:60%;width:0;background:linear-gradient(90deg,var(--amber),#f59e0b)"></div></div></div>
+        <div class="metric"><div class="metric-top"><span class="metric-name">🔐 Password Strength</span><span class="metric-val" style="color:var(--coral)">Weak</span></div><div class="metric-bar"><div class="metric-fill" style="--w:35%;width:0;background:linear-gradient(90deg,var(--coral),#f97316)"></div></div></div>
+        <div class="metric"><div class="metric-top"><span class="metric-name">☁️ Cloud Backup</span><span class="metric-val" style="color:#4ade80">Enabled</span></div><div class="metric-bar"><div class="metric-fill" style="--w:100%;width:0;background:linear-gradient(90deg,#4ade80,#22c55e)"></div></div></div>
+      </div>
+      <div class="dash-events">
+        <div class="event-title">Recent Activity</div>
+        <div class="event"><span class="event-dot" style="background:#4ade80"></span><span class="event-text">Virus scan completed — 0 threats found</span><span class="event-time">2h ago</span></div>
+        <div class="event"><span class="event-dot" style="background:var(--amber)"></span><span class="event-text">3 Windows updates available</span><span class="event-time">5h ago</span></div>
+        <div class="event"><span class="event-dot" style="background:var(--coral)"></span><span class="event-text">Weak passwords detected on 2 accounts</span><span class="event-time">1d ago</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">✓ No Fix, No Fee Guarantee</div>
+  <div class="trust-item">✓ No Callout Charge</div>
+  <div class="trust-item">✓ Home & Business Visits</div>
+  <div class="trust-item">✓ Windows & Mac Supported</div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <img src="images/logo.svg" alt="" class="about-watermark" aria-hidden="true"/>
+  <div class="inner">
+    <div class="section-label reveal">Who I Am</div>
+    <div class="section-title reveal d1">Your local specialist,<br/>not a call centre.</div>
+    <div class="about-grid">
+      <div class="reveal left">
+        <div class="about-panel">
+          <div class="about-logo-wrap"><img src="images/logo.svg" alt="JMR" style="width:52px;height:52px;"/></div>
+          <div>
+            <div class="years">20+</div>
+            <div class="years-lbl">Years IT Experience<br/>UK & Canada · Since 2002</div>
+            <div class="about-divider"></div>
+            <div class="about-badge-chip">🌐 Ladysmith → Victoria, BC</div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal right">
+        <p class="section-body">I'm Jon, the person behind JMR Computer Services. I've worked across communities, small businesses, and large enterprises in the UK and Canada since 2002. When you call me, you get me, someone who shows up, listens, and actually fixes the problem.</p>
+        <ul class="value-list">
+          <li><span class="v-icon">🔒</span><div><strong>Honest pricing</strong> — $70/hr with no surprise callout fees</div></li>
+          <li><span class="v-icon">🛡️</span><div><strong>No fix, no fee</strong> — if I can't solve it, you don't pay a penny</div></li>
+          <li><span class="v-icon">🏠</span><div><strong>Home & office visits</strong> — I come to you, evenings and weekends included</div></li>
+          <li><span class="v-icon">💬</span><div><strong>Plain English</strong> — no jargon, no upselling, just clear advice</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="inner">
+    <div class="services-top">
+      <div>
+        <div class="section-label reveal">What I Do</div>
+        <div class="section-title reveal d1">Services built around<br/>your real needs.</div>
+        <p class="section-body reveal d2">Core services listed below. If your issue isn't listed, just ask!</p>
+      </div>
+      <div class="price-pill reveal right">
+        <div class="rate">$70<small style="font-size:.9rem">/hr</small></div>
+        <div class="rate-note">No callout charge</div>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal d1"><div class="svc-icon">🦠</div><div class="svc-title">Virus Detection & Removal</div><p class="svc-desc">Full detection and removal for Windows or Mac. Get your device safe and clean again.</p></div>
+      <div class="service-card reveal d2"><div class="svc-icon">💾</div><div class="svc-title">Data Recovery</div><p class="svc-desc">Recovery services for hard disks, memory cards, and more — when it matters most.</p></div>
+      <div class="service-card reveal d3"><div class="svc-icon">☁️</div><div class="svc-title">Data Transfer</div><p class="svc-desc">Full transfer to cloud and/or removable media. Bespoke service tailored to your needs.</p></div>
+      <div class="service-card reveal d1"><div class="svc-icon">🖥️</div><div class="svc-title">Operating System Upgrades</div><p class="svc-desc">Stay secure and up to date. All devices upgraded to their latest supported OS version.</p></div>
+      <div class="service-card reveal d2"><div class="svc-icon">🔐</div><div class="svc-title">Cyber Security Health Check</div><p class="svc-desc">Secure your home or business with a full cyber health check and actionable plan.</p></div>
+      <div class="service-card reveal d3"><div class="svc-icon">🖨️</div><div class="svc-title">Printer Configuration</div><p class="svc-desc">Printer issues or new printer installation? Get in touch to discuss your setup.</p></div>
+      <div class="service-card reveal d1"><div class="svc-icon">💻</div><div class="svc-title">Laptop Screen Replacement</div><p class="svc-desc">Cracked or dead screens fixed across a variety of laptop makes and models.</p></div>
+      <div class="service-card reveal d2"><div class="svc-icon">🎮</div><div class="svc-title">Games Console Modifications</div><p class="svc-desc">Modify older consoles to take advantage of new software and hardware capabilities.</p></div>
+      <div class="service-card reveal d3"><div class="svc-icon">📋</div><div class="svc-title">License Cost Assessment</div><p class="svc-desc">I audit your software licensing, identify overlap, and show you how to save money.</p></div>
+      <div class="service-card reveal d1"><div class="svc-icon">🧩</div><div class="svc-title">Software Selection & Advisory</div><p class="svc-desc">I assess your business needs and recommend the right tools without overspending.</p></div>
+      <div class="service-card reveal d2"><div class="svc-icon">📱</div><div class="svc-title">Endpoint Device Management</div><p class="svc-desc">iPads, corporate phones, tablets — full setup so your devices are secure from day one.</p></div>
+      <div class="service-card reveal d3"><div class="svc-icon">✉️</div><div class="svc-title">Mailbox Migration & Email</div><p class="svc-desc">Migrations, delivery fixes, and professional email setup across M365 and Google Workspace.</p></div>
+      <div class="service-card reveal d1"><div class="svc-icon">🌐</div><div class="svc-title">Cloud Services Setup & Support</div><p class="svc-desc">Move to the cloud with confidence — M365, Google Workspace, backup solutions and more.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="inner">
+    <div class="section-label reveal">Reviews</div>
+    <div class="section-title reveal d1">What clients say.</div>
+    <div class="testi-grid">
+      <div class="testi-card reveal left">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">I had the pleasure of working with Jon last week. He came to my home office on Friday evening and worked on my issues for over 2 hours. He figured out what other technicians couldn't — my computer is up and running properly again.</p>
+        <div class="testi-stars">★★★★★ — Home Office Client</div>
+      </div>
+      <div class="testi-card reveal right">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">I asked JMR to set up a new website for my small business, as well as setting up my POS system for use at craft markets. I was very pleased with what they managed to do and would recommend their services to anyone.</p>
+        <div class="testi-stars">★★★★★ — Small Business Owner</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="inner">
+    <div class="section-label reveal">Common Questions</div>
+    <div class="section-title reveal d1">Quick answers.</div>
+    <div class="faq-grid">
+      <div class="faq-item reveal d1"><button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">Do you charge a callout fee? <span class="arrow">▼</span></button><div class="faq-a">No — there is no callout charge. You only pay if I fix the problem. If I can't resolve your issue, you won't owe a penny.</div></div>
+      <div class="faq-item reveal d2"><button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">Do you work on Macs as well as PCs? <span class="arrow">▼</span></button><div class="faq-a">Yes, I work on both Windows and Mac OS systems, including virus removal, OS upgrades, data recovery, and general troubleshooting.</div></div>
+      <div class="faq-item reveal d1"><button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">How quickly can you come out? <span class="arrow">▼</span></button><div class="faq-a">I aim to respond promptly and can often visit within a day or two. Evening and weekend appointments are available.</div></div>
+      <div class="faq-item reveal d2"><button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">What areas do you cover? <span class="arrow">▼</span></button><div class="faq-a">I service clients from Ladysmith to Victoria — including Duncan, Cobble Hill, Mill Bay, Langford, Colwood, and surrounding areas.</div></div>
+      <div class="faq-item reveal d1"><button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">Can you help with Microsoft 365 or Google Workspace? <span class="arrow">▼</span></button><div class="faq-a">Absolutely. I assist with full setup, mailbox migration, troubleshooting, and ongoing support for both platforms.</div></div>
+      <div class="faq-item reveal d2"><button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">Do you set up business mobile devices? <span class="arrow">▼</span></button><div class="faq-a">Yes — full setup of iPads, tablets, and corporate mobiles, including enrolment, email setup, and security configuration.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="inner">
+    <div class="section-label reveal">Get in Touch</div>
+    <div class="section-title reveal d1">Ready to get started?</div>
+    <div class="contact-grid">
+      <div class="reveal left">
+        <p class="section-body">Give me a call or send a message — I'll get back to you promptly. No callout charges, no obligation, just helpful advice.</p>
+        <div style="margin-top:1.6rem;">
+          <div class="contact-item"><div class="c-icon">📞</div><div><div class="c-label">Phone</div><div class="c-value"><a href="tel:7785573669">(778) 557-3669</a></div></div></div>
+          <div class="contact-item"><div class="c-icon">✉️</div><div><div class="c-label">Email</div><div class="c-value"><a href="mailto:support@jmrcomputerservices.ca">support@jmrcomputerservices.ca</a></div></div></div>
+          <div class="contact-item"><div class="c-icon">📍</div><div><div class="c-label">Service Area</div><div class="c-value">Ladysmith to Victoria, BC</div></div></div>
+        </div>
+        <div class="nofee-box">
+          <div class="icon">🛡️</div>
+          <h3>No Fix, No Fee</h3>
+          <p>If I can't resolve your issue, you won't pay a penny. No callout charges. No hidden fees. Just honest, reliable IT support.</p>
+        </div>
+      </div>
+      <div class="reveal right">
+        <div class="contact-form">
+          <h3 style="font-family:'Poppins',sans-serif;font-size:1rem;font-weight:800;color:var(--navy);margin-bottom:1.2rem;">Send a message</h3>
+          <div id="form-success" style="display:none;background:#e6f4ea;border:1px solid #b7dfbf;border-radius:10px;padding:1.4rem;text-align:center;"><p style="color:#1a7a3a;font-weight:700;">✅ Message sent! I'll get back to you shortly.</p></div>
+          <form action='/thank-you' id='contact-form' method='POST' name='contact' data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="subject" value="New website enquiry (%{submissionId})"/>
+            <input type="hidden" name="form-name" value="contact"/>
+            <p hidden><label>Leave this empty: <input name="bot-field"/></label></p>
+            <div class="form-row">
+              <div class="form-group"><label>Your Name</label><input type="text" name="name" placeholder="e.g. John Smith" required/></div>
+              <div class="form-group"><label>Phone (optional)</label><input type="tel" name="phone" placeholder="(250) 000-0000"/></div>
+            </div>
+            <div class="form-group"><label>Email Address</label><input type="email" name="email" required placeholder="you@example.com"/></div>
+            <div class="form-group">
+              <label>Service Needed</label>
+              <select name="service">
+                <option value="">— Select a service —</option>
+                <option>Virus Detection & Removal</option>
+                <option>Data Recovery</option>
+                <option>Cyber Security Health Check</option>
+                <option>Mailbox Migration & Email Support</option>
+                <option>Cloud Services Setup</option>
+                <option>Endpoint Device Management</option>
+                <option>Operating System Upgrade</option>
+                <option>Laptop Screen Replacement</option>
+                <option>Printer Configuration</option>
+                <option>License Cost Assessment</option>
+                <option>Software Selection & Advisory</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group"><label>Message</label><textarea name="message" required placeholder="Briefly describe your issue or question..."></textarea></div>
+            <button class="form-submit" type="submit" id="submit-btn">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <img src="images/logo.svg" alt="JMR Computer Services"/>
+    <div style="display:flex;align-items:center;gap:1rem;">
+      <a href="https://www.facebook.com/jmrcomputerservicesBC/" target="_blank" aria-label="Facebook" style="color:rgba(255,255,255,.45);text-decoration:none;transition:color .2s;" onmouseover="this.style.color='#F5A623'" onmouseout="this.style.color='rgba(255,255,255,.45)'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <p>© <span id="year">2026</span> JMR Computer Services · Ladysmith to Victoria, BC</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
