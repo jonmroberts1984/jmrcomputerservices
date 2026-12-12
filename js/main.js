@@ -56,8 +56,8 @@
     try{
       const res=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()});
       if(res.ok){form.style.display='none';$('form-success').style.display='block';}
-      else{btn.textContent='Something went wrong, try again';btn.disabled=false;}
-    }catch(err){btn.textContent='Something went wrong, try again';btn.disabled=false;}
+      else{btn.textContent='Something Went Wrong, Try Again';btn.disabled=false;}
+    }catch(err){btn.textContent='Something Went Wrong, Try Again';btn.disabled=false;}
   });}
 
   // Open / closed indicator (hours: Mon-Fri 5-10 pm, Sat & Sun 24 hours, Pacific time)
@@ -68,11 +68,11 @@
       const day=parts.find(x=>x.type==='weekday').value,hr=+parts.find(x=>x.type==='hour').value%24;
       const weekend=day==='Sat'||day==='Sun';
       const open=weekend||(hr>=17&&hr<22);
-      let txt='Open now';
+      let txt='Open Now';
       if(!open){
-        if(hr<17)txt='Closed now · opens today at 5 pm';
-        else if(day==='Fri')txt='Closed now · opens at midnight';
-        else txt='Closed now · opens tomorrow at 5 pm';
+        if(hr<17)txt='Closed · Opens Today at 5 pm';
+        else if(day==='Fri')txt='Closed · Opens at Midnight';
+        else txt='Closed · Opens Tomorrow at 5 pm';
       }
       $('open-text').textContent=txt;
       st.classList.toggle('open',open);
