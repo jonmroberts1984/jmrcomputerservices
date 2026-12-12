@@ -3,22 +3,20 @@
   const $=id=>document.getElementById(id);
   const header=document.querySelector('.site-header');
   const burger=$('burger');
-  const dd=document.querySelector('.dd');
-  const ddBtn=dd&&dd.querySelector('button');
+  const dds=[...document.querySelectorAll('.dd')];
 
   // Mobile menu
   const setMenu=open=>{header.classList.toggle('open',open);burger.setAttribute('aria-expanded',open?'true':'false');};
   if(burger)burger.addEventListener('click',()=>setMenu(!header.classList.contains('open')));
 
-  // Services dropdown (click / keyboard; hover handled in CSS on desktop)
-  const setDd=open=>{dd.classList.toggle('open',open);ddBtn.setAttribute('aria-expanded',open?'true':'false');};
-  if(ddBtn){
-    ddBtn.addEventListener('click',()=>setDd(!dd.classList.contains('open')));
-    document.addEventListener('click',e=>{if(!dd.contains(e.target))setDd(false);});
-  }
+  // Dropdowns (click / keyboard; hover handled in CSS on desktop)
+  const setDd=(d,open)=>{d.classList.toggle('open',open);d.querySelector('button').setAttribute('aria-expanded',open?'true':'false');};
+  dds.forEach(d=>d.querySelector('button').addEventListener('click',()=>{const o=!d.classList.contains('open');dds.forEach(x=>setDd(x,false));setDd(d,o);}));
+  document.addEventListener('click',e=>{dds.forEach(d=>{if(!d.contains(e.target))setDd(d,false);});});
   document.addEventListener('keydown',e=>{
     if(e.key!=='Escape')return;
-    if(dd&&dd.classList.contains('open')){setDd(false);ddBtn.focus();}
+    const open=dds.find(d=>d.classList.contains('open'));
+    if(open){setDd(open,false);open.querySelector('button').focus();}
     else if(header.classList.contains('open')){setMenu(false);burger.focus();}
   });
 
@@ -44,7 +42,7 @@
     }
     const a=e.target.closest('[data-svc]');
     if(a){const sel=$('f-service');sel.value=a.dataset.svc;}
-    if(e.target.closest('.main-nav a')){setMenu(false);if(dd)setDd(false);}
+    if(e.target.closest('.main-nav a')){setMenu(false);dds.forEach(d=>setDd(d,false));}
   });
 
   // Contact form (Netlify Forms, with inline success message)
@@ -60,25 +58,27 @@
     }catch(err){btn.textContent='Something Went Wrong, Try Again';btn.disabled=false;}
   });}
 
-  // Open / closed indicator (hours: Mon-Fri 5-10 pm, Sat & Sun 24 hours, Pacific time)
+  // Open / closed indicator (Pacific time). Minutes from midnight: [opens, closes]
+  const HOURS={Mon:[1020,1320],Tue:[1020,1320],Wed:[1020,1320],Thu:[1110,1320],Fri:[1020,1320],Sat:[720,1320],Sun:[540,1320]};
+  const DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const fmt=m=>{const h=Math.floor(m/60),mm=m%60,h12=h%12||12;return h12+(mm?':'+String(mm).padStart(2,'0'):'')+(h<12?' am':' pm');};
   const st=$('open-status');
   if(st){
     try{
-      const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Vancouver',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date());
-      const day=parts.find(x=>x.type==='weekday').value,hr=+parts.find(x=>x.type==='hour').value%24;
-      const weekend=day==='Sat'||day==='Sun';
-      const open=weekend||(hr>=17&&hr<22);
+      const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Vancouver',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+      const day=parts.find(x=>x.type==='weekday').value;
+      const now=(+parts.find(x=>x.type==='hour').value%24)*60+(+parts.find(x=>x.type==='minute').value);
+      const [o,c]=HOURS[day];
+      const open=now>=o&&now<c;
       let txt='Open Now';
       if(!open){
-        if(hr<17)txt='Closed · Opens Today at 5 pm';
-        else if(day==='Fri')txt='Closed · Opens at Midnight';
-        else txt='Closed · Opens Tomorrow at 5 pm';
+        if(now<o)txt='Closed · Opens Today at '+fmt(o);
+        else txt='Closed · Opens Tomorrow at '+fmt(HOURS[DAYS[(DAYS.indexOf(day)+1)%7]][0]);
       }
       $('open-text').textContent=txt;
       st.classList.toggle('open',open);
       st.hidden=false;
-      const rows=document.querySelectorAll('.hours li');
-      if(rows.length===2)rows[weekend?1:0].classList.add('today');
+      document.querySelectorAll('.hours li[data-days]').forEach(r=>{if(r.dataset.days.split(' ').includes(day))r.classList.add('today');});
     }catch(err){}
   }
 
