@@ -1,4 +1,8 @@
 /* JMR Computer Services - main stylesheet (modern layout, Dec 2026) */
+/* Self-hosted fonts (SIL Open Font License), latin subset */
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/dm-sans-latin.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-700-latin.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/poppins-800-latin.woff2) format('woff2')}
 :root{
   --coral:#C14A22;--coral-dk:#A63E1B;--coral-on-dark:#F08A64;--coral-tint:#FBE9E1;
   --amber:#F5A623;--navy:#1A2545;--navy-lt:#243060;--navy-dk:#121A33;
@@ -90,6 +94,21 @@ a{color:inherit;text-decoration:none}
 .perks b{display:block;color:var(--navy);font-size:.92rem}
 .g-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
 
+/* Town pages */
+.crumbs{display:flex;gap:.5rem;align-items:center;font-size:.9rem;color:var(--on-dark);margin-bottom:6px}
+.crumbs a{color:var(--amber);font-weight:700}
+.crumbs a:hover{text-decoration:underline}
+.town-hero h1{font-size:clamp(2.2rem,4.4vw,3.4rem)}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.town-cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.town-cta .hero-btns{margin-top:0}
+.areas a{color:inherit}
+.areas a:hover{color:var(--amber)}
+.areas li:has(a){border-color:var(--amber)}
+.f-areas{flex-basis:100%;font-size:.88rem}
+.f-areas a{color:var(--white);font-weight:700}
+.f-areas a:hover{color:var(--amber)}
+
 /* Proof strip */
 .proof{background:var(--amber);color:var(--navy)}
 .proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-block:16px}
@@ -129,8 +148,13 @@ h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800}
 
 /* For businesses band */
 .biz{background:var(--white);border-bottom:1px solid var(--line)}
-.bizg{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+.bizg{display:grid;grid-template-columns:.85fr 1.15fr;gap:32px 48px;align-items:center}
 .bizg .btn-primary{margin-top:22px}
+.partner{grid-column:1/-1;display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--navy);color:var(--white);border-radius:var(--radius);padding:22px 24px}
+.partner .ib{background:rgba(245,166,35,.16);color:var(--amber)}
+.partner>div{flex:1 1 280px}
+.partner h3{font-size:1.15rem;margin-bottom:4px}
+.partner p{color:var(--on-dark);font-size:.97rem}
 .biz-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .biz-list li{display:flex;gap:14px;align-items:flex-start;padding:20px;border-radius:var(--radius);background:var(--navy);color:var(--white)}
 .biz-list .ib{background:rgba(245,166,35,.16);color:var(--amber)}
@@ -167,14 +191,22 @@ h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800}
 .areas li{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.25rem .75rem;font-size:.88rem;color:var(--on-dark-2)}
 
 /* FAQ */
-.fq{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}
-.fq .lead a{color:var(--coral);font-weight:700}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:700;display:flex;justify-content:space-between;gap:12px;font-size:1.02rem}
+.faq{background:var(--white)}
+.faq-head{display:flex;justify-content:space-between;align-items:end;gap:12px 24px;flex-wrap:wrap;margin-bottom:28px}
+.faq-head .lead{margin:0}
+.faq-head .lead a{color:var(--coral);font-weight:700}
+.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+details{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:border-color .2s}
+details:hover,details[open]{border-color:#E9C9BA}
+summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:1.02rem}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--coral);font-size:1.4rem;line-height:1}
+summary::after{content:"+";color:var(--coral);font-size:1.4rem;line-height:1;flex:none}
 details[open] summary::after{content:"–"}
 details p{color:var(--muted);padding-bottom:16px}
+.faq-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--navy);color:var(--white);border-radius:12px;padding:12px 12px 12px 18px}
+.faq-cta b{display:block;font-family:var(--head)}
+.faq-cta span{font-size:.9rem;color:var(--on-dark)}
+.faq-cta .btn-primary{min-height:42px;white-space:nowrap}
 
 /* Contact */
 .ct{background:var(--cream)}
@@ -224,7 +256,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 20px;flex-wrap:
   .site-header.open .mega h3{color:var(--amber)}
   .site-header.open .mega a{color:#D6DBEA}
   .site-header.open .mega a:hover{background:rgba(255,255,255,.08);color:var(--white)}
-  .hg,.abg,.fq,.ctg,.bizg{grid-template-columns:1fr;gap:28px}
+  .hg,.abg,.ctg,.bizg{grid-template-columns:1fr;gap:28px}
   .hero-copy{padding-bottom:0}
   .reach{margin-bottom:40px}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -237,7 +269,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 20px;flex-wrap:
   .hero{padding-top:36px}
   .hero-copy{padding-bottom:40px}
   .chip{flex-direction:column;align-items:flex-start;font-size:.9rem;gap:.5rem}
-  .grid,.sg,.row,.biz-list{grid-template-columns:1fr}
+  .grid,.sg,.row,.biz-list,.faq-grid{grid-template-columns:1fr}
   .proof li{justify-content:flex-start;font-size:.9rem}
   .card .tag{display:none}
   .reach{padding:20px}.reach-btns{grid-template-columns:1fr}.perks{display:none}
