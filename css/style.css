@@ -44,7 +44,7 @@ a{color:inherit;text-decoration:none}
 .dd{position:relative}
 .dd>button .i{transition:transform .2s}
 .dd.open>button .i{transform:rotate(180deg)}
-.mega{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);width:660px;background:var(--white);color:var(--navy);border-radius:var(--radius);box-shadow:0 24px 60px rgba(10,15,35,.3);padding:1.1rem;display:none;grid-template-columns:repeat(3,1fr);gap:1rem}
+.mega{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);width:760px;background:var(--white);color:var(--navy);border-radius:var(--radius);box-shadow:0 24px 60px rgba(10,15,35,.3);padding:1.1rem;display:none;grid-template-columns:repeat(3,1fr);gap:1rem}
 .dd::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
 .dd.open .mega{display:grid}
 @media(hover:hover) and (min-width:961px){.dd:hover .mega{display:grid}}
@@ -56,7 +56,7 @@ a{color:inherit;text-decoration:none}
 .hd-tel:hover{color:var(--amber)}
 .hd .btn-primary{white-space:nowrap}
 @media (max-width:1400px){.main-nav>a,.dd>button{padding:.5rem .6rem}.hd{gap:1rem}}
-@media (max-width:1240px){.hd-tel{display:none}}
+@media (max-width:1060px){.hd-tel{display:none}}
 @media (max-width:1100px){.main-nav>a,.dd>button{padding:.5rem .55rem;font-size:.93rem}.hd{gap:.9rem}}
 .hd .btn-primary{min-height:42px}
 .burger{display:none;margin-left:auto;background:none;border:0;color:var(--white);width:44px;height:44px;place-items:center;cursor:pointer;font-size:1.5rem}
@@ -306,3 +306,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 20px;flex-wrap:
 @media (max-width:600px){.book{padding:18px 12px}.book-sec{padding:20px 0 40px}.book-hero{padding:28px 0 26px}.book iframe{height:860px}.book-head .btn{width:100%;justify-content:center}}
 .biz-why+.partner{margin-top:16px}
 .bizg .hero-btns{margin-top:22px}.bizg .hero-btns .btn-primary{margin-top:0}
+.mega .mega-cta{grid-column:1/-1;display:flex;align-items:center;gap:.8rem;background:var(--navy);color:var(--white);padding:.75rem 1rem;border-radius:10px;font-weight:600}
+.mega .mega-cta:hover{background:var(--coral);color:var(--white)}
+.mega-cta .i{color:var(--amber);flex:none}
+.mega-cta:hover .i{color:var(--white)}
+.mega-cta span{flex:1;font-size:.85rem;color:#D6DBEA;font-weight:500}
+.mega-cta:hover span{color:var(--white)}
+.mega-cta b{display:block;font-size:.95rem;color:var(--white);font-weight:700}
+@media(max-width:960px){.site-header.open .mega .mega-cta{background:rgba(255,255,255,.08);margin-top:.3rem}}
