@@ -47,6 +47,13 @@
 
   // Contact form (Netlify Forms, with inline success message)
   const form=$('contact-form');
+  // Phone becomes required when the visitor asks to be called or texted
+  if(form){form.addEventListener('change',e=>{
+    if(e.target.name!=='contact-method')return;
+    const need=e.target.value!=='Email';
+    $('f-phone').required=need;
+    $('phone-opt').textContent=need?'(Required)':'(Optional)';
+  });}
   if(form){form.addEventListener('submit',async function(e){
     e.preventDefault();
     const btn=$('submit-btn');
