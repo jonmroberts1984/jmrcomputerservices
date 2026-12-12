@@ -197,7 +197,6 @@ h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800}
 .g-rating{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--white);text-decoration:none;font-weight:600}
 .g-rating b{font:800 2rem/1 var(--head);color:var(--amber)}
 .g-rating .stars{margin:0}
-.rev-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .rev-nav{display:flex;gap:8px}
 .rev-btn{width:42px;height:42px;border-radius:50%;border:2px solid rgba(255,255,255,.35);background:transparent;color:var(--white);display:grid;place-items:center;cursor:pointer}
 .rev-btn:hover,.rev-btn:focus-visible{border-color:var(--amber);color:var(--amber)}
@@ -206,6 +205,26 @@ h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800}
 .rev-track::-webkit-scrollbar{display:none}
 .rev-track .rev{flex:0 0 100%;scroll-snap-align:start;display:flex;flex-direction:column}
 .rev-track .rev figcaption{margin-top:auto;padding-top:10px}
+/* About (light) + Reviews (dark) as separate sections */
+.ab{background:var(--cream);color:var(--text)}
+.ab .lead{color:var(--muted)}
+.ab .lead+.lead{margin-top:14px}
+.ab .lbl{color:var(--coral)}
+.ab .facts{margin-top:0}
+.ab .facts b{color:var(--coral)}
+.ab .facts span{color:var(--muted)}
+.ab-side h3{font-size:1.05rem;margin-top:28px}
+.ab .areas{margin-top:12px}
+.ab .areas li{border-color:var(--line);color:var(--text);background:var(--white)}
+.ab .areas li:has(a){border-color:var(--amber)}
+.ab .areas a:hover{color:var(--coral)}
+.abg{align-items:center}
+.rv{background:var(--navy);color:var(--white)}
+.rv .lbl{color:var(--coral-on-dark)}
+.rv-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.rv-head .g-rating{margin-top:10px}
+@media(min-width:700px){.rev-track .rev{flex-basis:calc((100% - 14px)/2)}}
+@media(min-width:1000px){.rev-track .rev{flex-basis:calc((100% - 28px)/3)}}
 .g-rating span:last-child{color:var(--on-dark);text-decoration:underline;text-underline-offset:3px}
 .facts{display:flex;gap:28px;margin-top:24px;flex-wrap:wrap}
 .facts b{display:block;font:800 2rem/1 var(--head);color:var(--amber)}
