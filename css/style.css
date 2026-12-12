@@ -1,4 +1,8 @@
 /* JMR Computer Services - main stylesheet (modern layout, Dec 2026) */
+/* Self-hosted fonts (SIL Open Font License), latin subset */
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/dm-sans-latin.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-700-latin.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/poppins-800-latin.woff2) format('woff2')}
 :root{
   --coral:#C14A22;--coral-dk:#A63E1B;--coral-on-dark:#F08A64;--coral-tint:#FBE9E1;
   --amber:#F5A623;--navy:#1A2545;--navy-lt:#243060;--navy-dk:#121A33;
