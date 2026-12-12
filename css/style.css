@@ -218,6 +218,9 @@ details p{color:var(--muted);padding-bottom:16px}
 .qc-call a{white-space:nowrap}
 .qc-call>span:nth-child(2){flex:1}
 .qc-btns{display:flex;gap:8px}
+.qc-book{flex-wrap:wrap}
+.qc-book>span:nth-child(2){flex:1}
+.qc-book .mini{white-space:nowrap;background:var(--coral);border-color:var(--coral);color:var(--white)}
 .mini{display:inline-flex;align-items:center;min-height:40px;padding:0 1rem;border-radius:999px;border:2px solid var(--navy);font-weight:700;font-size:.92rem}
 .mini:first-child{background:var(--coral);border-color:var(--coral);color:var(--white)}
 .mini:hover{transform:translateY(-1px)}
