@@ -39,7 +39,6 @@
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday",
         "Friday"
       ],
       "opens": "17:00",
@@ -48,11 +47,26 @@
     {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": [
-        "Saturday",
+        "Thursday"
+      ],
+      "opens": "18:30",
+      "closes": "22:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday"
+      ],
+      "opens": "12:00",
+      "closes": "22:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
         "Sunday"
       ],
-      "opens": "00:00",
-      "closes": "23:59"
+      "opens": "09:00",
+      "closes": "22:00"
     }
   ],
   "address": {
@@ -379,8 +393,10 @@
     <div class="status" id="open-status" hidden><span class="dot"></span><span id="open-text"></span></div>
     <h2 id="reach-title">When You Can Reach Me</h2>
     <ul class="hours">
-      <li><span>Monday to Friday</span><b>5 pm – 10 pm</b></li>
-      <li><span>Saturday &amp; Sunday</span><b>Open 24 Hours</b></li>
+      <li data-days="Mon Tue Wed Fri"><span>Mon–Wed &amp; Fri</span><b>5 pm – 10 pm</b></li>
+      <li data-days="Thu"><span>Thursday</span><b>6:30 pm – 10 pm</b></li>
+      <li data-days="Sat"><span>Saturday</span><b>12 pm – 10 pm</b></li>
+      <li data-days="Sun"><span>Sunday</span><b>9 am – 10 pm</b></li>
     </ul>
     <div class="reach-btns">
       <a class="btn-primary" href="tel:7785573669"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Call (778) 557-3669</a>
@@ -492,7 +508,7 @@
       <div class="qc-book"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg></span><span><small>Book Online</small>Pick a Time That Suits You</span><a class="mini" href="/book/">Book a Time</a></div>
       <a href="mailto:support@jmrcomputerservices.ca"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span><span><small>Email</small>support@jmrcomputerservices.ca</span></a>
       <div class="qc-info">
-        <p><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span><b>Hours</b>Mon–Fri 5 pm – 10 pm · Sat &amp; Sun Open 24 Hours</span></p>
+        <p><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span><b>Hours</b>Mon–Wed &amp; Fri 5 pm – 10 pm · Thu 6:30 pm – 10 pm · Sat 12 pm – 10 pm · Sun 9 am – 10 pm</span></p>
         <p><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Area</b>Cobble Hill to Victoria, BC</span></p>
         <p><svg class="i" aria-hidden="true"><use href="#i-cash"/></svg><span><b>Payment</b>Cash or e-Transfer · No Travel Charge</span></p>
       </div>

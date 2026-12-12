@@ -58,25 +58,27 @@
     }catch(err){btn.textContent='Something Went Wrong, Try Again';btn.disabled=false;}
   });}
 
-  // Open / closed indicator (hours: Mon-Fri 5-10 pm, Sat & Sun 24 hours, Pacific time)
+  // Open / closed indicator (Pacific time). Minutes from midnight: [opens, closes]
+  const HOURS={Mon:[1020,1320],Tue:[1020,1320],Wed:[1020,1320],Thu:[1110,1320],Fri:[1020,1320],Sat:[720,1320],Sun:[540,1320]};
+  const DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const fmt=m=>{const h=Math.floor(m/60),mm=m%60,h12=h%12||12;return h12+(mm?':'+String(mm).padStart(2,'0'):'')+(h<12?' am':' pm');};
   const st=$('open-status');
   if(st){
     try{
-      const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Vancouver',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date());
-      const day=parts.find(x=>x.type==='weekday').value,hr=+parts.find(x=>x.type==='hour').value%24;
-      const weekend=day==='Sat'||day==='Sun';
-      const open=weekend||(hr>=17&&hr<22);
+      const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Vancouver',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+      const day=parts.find(x=>x.type==='weekday').value;
+      const now=(+parts.find(x=>x.type==='hour').value%24)*60+(+parts.find(x=>x.type==='minute').value);
+      const [o,c]=HOURS[day];
+      const open=now>=o&&now<c;
       let txt='Open Now';
       if(!open){
-        if(hr<17)txt='Closed · Opens Today at 5 pm';
-        else if(day==='Fri')txt='Closed · Opens at Midnight';
-        else txt='Closed · Opens Tomorrow at 5 pm';
+        if(now<o)txt='Closed · Opens Today at '+fmt(o);
+        else txt='Closed · Opens Tomorrow at '+fmt(HOURS[DAYS[(DAYS.indexOf(day)+1)%7]][0]);
       }
       $('open-text').textContent=txt;
       st.classList.toggle('open',open);
       st.hidden=false;
-      const rows=document.querySelectorAll('.hours li');
-      if(rows.length===2)rows[weekend?1:0].classList.add('today');
+      document.querySelectorAll('.hours li[data-days]').forEach(r=>{if(r.dataset.days.split(' ').includes(day))r.classList.add('today');});
     }catch(err){}
   }
 
