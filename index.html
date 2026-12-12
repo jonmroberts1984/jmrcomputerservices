@@ -36,13 +36,22 @@
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
       "opens": "17:00",
       "closes": "22:00"
     },
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Saturday", "Sunday"],
+      "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+      ],
       "opens": "00:00",
       "closes": "23:59"
     }
@@ -111,6 +120,20 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
+          "name": "Remote Support"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "New Computer & Phone Setup"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
           "name": "Data Recovery"
         }
       },
@@ -118,28 +141,7 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Data Transfer"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Operating System Upgrades"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Cyber Security Health Check"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Printer Configuration"
+          "name": "Wi-Fi & Network Fixes"
         }
       },
       {
@@ -153,28 +155,35 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Point of Sale (POS) Setup"
+          "name": "Smart TV & Home Device Setup"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "License Cost Assessment"
+          "name": "Tech Help & Lessons for Seniors"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Software Selection & Advisory"
+          "name": "Operating System Upgrades"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Endpoint Device Management"
+          "name": "Printer Configuration"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Data Transfer"
         }
       },
       {
@@ -195,14 +204,42 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Remote Support"
+          "name": "Monthly Business Support"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Monthly Business Support"
+          "name": "Cyber Security Health Check"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Point of Sale (POS) Setup"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Endpoint Device Management"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Software Selection & Advisory"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "License Cost Assessment"
         }
       }
     ]
@@ -291,20 +328,21 @@
 </script>
 </head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="i-bug" viewBox="0 0 24 24"><path d="M8 2l1.88 1.88M14.12 3.88L16 2M9 7.13v-1a3 3 0 1 1 6 0v1M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6zM12 20v-9M6.53 9C4.6 8.8 3 7.1 3 5M6 13H2M3 21c0-2.1 1.7-3.9 3.8-4M20.97 5c0 2.1-1.6 3.8-3.5 4M22 13h-4M17.2 17c2.1.1 3.8 1.9 3.8 4"/></symbol><symbol id="i-drive" viewBox="0 0 24 24"><path d="M22 12H2M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11zM6 16h.01M10 16h.01"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M4 14.9A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 2.5 8.2M12 12v9M16 16l-4-4-4 4"/></symbol><symbol id="i-monitor" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8 21h8M12 17v4"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4"/></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v8H6z"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><path d="M5 4h14a1 1 0 0 1 1 1v11H4V5a1 1 0 0 1 1-1zM2 20h20"/></symbol><symbol id="i-pos" viewBox="0 0 24 24"><path d="M3 7h18v13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zM7 3h10l4 4H3zM7 11h4M7 15h4M15 11h2M15 15h2"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M9 13h6M9 17h4"/></symbol><symbol id="i-compass" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20zM16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36z"/></symbol><symbol id="i-mobile" viewBox="0 0 24 24"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM12 18h.01"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0zM12 7a3 3 0 1 0 0 6 3 3 0 1 0 0-6z"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82zM7 7h.01"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM9 22V12h6v10"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-brief" viewBox="0 0 24 24"><path d="M4 7h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1zM9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></symbol><symbol id="i-sms" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM8 9h8M8 13h5"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20zM12 6v6l4 2"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol><symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></symbol><symbol id="i-remote" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8 21h8M12 17v4M9 10l3-3 3 3M12 7v6"/></symbol><symbol id="i-cal" viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM16 2v4M8 2v4M3 10h18M8 15l2 2 4-4"/></symbol><symbol id="i-cash" viewBox="0 0 24 24"><path d="M3 6h18a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zM12 9a3 3 0 1 0 0 6 3 3 0 1 0 0-6zM6 12h.01M18 12h.01"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol></svg>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="i-bug" viewBox="0 0 24 24"><path d="M8 2l1.88 1.88M14.12 3.88L16 2M9 7.13v-1a3 3 0 1 1 6 0v1M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6zM12 20v-9M6.53 9C4.6 8.8 3 7.1 3 5M6 13H2M3 21c0-2.1 1.7-3.9 3.8-4M20.97 5c0 2.1-1.6 3.8-3.5 4M22 13h-4M17.2 17c2.1.1 3.8 1.9 3.8 4"/></symbol><symbol id="i-drive" viewBox="0 0 24 24"><path d="M22 12H2M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11zM6 16h.01M10 16h.01"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M4 14.9A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 2.5 8.2M12 12v9M16 16l-4-4-4 4"/></symbol><symbol id="i-monitor" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8 21h8M12 17v4"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4"/></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v8H6z"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><path d="M5 4h14a1 1 0 0 1 1 1v11H4V5a1 1 0 0 1 1-1zM2 20h20"/></symbol><symbol id="i-pos" viewBox="0 0 24 24"><path d="M3 7h18v13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zM7 3h10l4 4H3zM7 11h4M7 15h4M15 11h2M15 15h2"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M9 13h6M9 17h4"/></symbol><symbol id="i-compass" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20zM16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36z"/></symbol><symbol id="i-mobile" viewBox="0 0 24 24"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM12 18h.01"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0zM12 7a3 3 0 1 0 0 6 3 3 0 1 0 0-6z"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82zM7 7h.01"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM9 22V12h6v10"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-brief" viewBox="0 0 24 24"><path d="M4 7h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1zM9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></symbol><symbol id="i-sms" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM8 9h8M8 13h5"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20zM12 6v6l4 2"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol><symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></symbol><symbol id="i-remote" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8 21h8M12 17v4M9 10l3-3 3 3M12 7v6"/></symbol><symbol id="i-cal" viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM16 2v4M8 2v4M3 10h18M8 15l2 2 4-4"/></symbol><symbol id="i-cash" viewBox="0 0 24 24"><path d="M3 6h18a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zM12 9a3 3 0 1 0 0 6 3 3 0 1 0 0-6zM6 12h.01M18 12h.01"/></symbol><symbol id="i-setup" viewBox="0 0 24 24"><path d="M3 5h12a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM6 19h6M9 15v4M19 4h2a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM20 17h.01"/></symbol><symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></symbol><symbol id="i-tv" viewBox="0 0 24 24"><path d="M4 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2zM17 2l-5 5-5-5"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol></svg>
 <a href="#main" class="skip-link">Skip to content</a>
 
 <header class="site-header"><div class="wrap hd">
   <a href="#top" class="brand" aria-label="JMR Computer Services, back to top"><img src="images/logo.svg" alt="" width="52" height="52"/><span aria-hidden="true">JMR<small>COMPUTER SERVICES</small></span></a>
   <nav class="main-nav" id="main-nav" aria-label="Main">
     <div class="dd"><button type="button" aria-expanded="false" aria-controls="mega">Services<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></button>
-      <div class="mega" id="mega"><div><h3>Home &amp; repairs</h3><a href="#services" data-f="home">Virus Detection &amp; Removal</a><a href="#services" data-f="home">Remote Support</a><a href="#services" data-f="home">Operating System Upgrades</a><a href="#services" data-f="home">Laptop Screen Replacement</a><a href="#services" data-f="home">Printer Configuration</a></div><div><h3>Data &amp; cloud</h3><a href="#services" data-f="data">Data Recovery</a><a href="#services" data-f="data">Data Transfer</a><a href="#services" data-f="data">Mailbox Migration &amp; Email</a><a href="#services" data-f="data">Cloud Services Setup &amp; Support</a></div><div><h3>Business IT</h3><a href="#services" data-f="biz">Monthly Business Support</a><a href="#services" data-f="biz">Cyber Security Health Check</a><a href="#services" data-f="biz">Point of Sale (POS) Setup</a><a href="#services" data-f="biz">Endpoint Device Management</a><a href="#services" data-f="biz">Software Selection &amp; Advisory</a><a href="#services" data-f="biz">License Cost Assessment</a></div></div></div>
+      <div class="mega" id="mega"><div><h3>Home &amp; repairs</h3><a href="#services" data-f="home">Virus Detection &amp; Removal</a><a href="#services" data-f="home">Remote Support</a><a href="#services" data-f="home">New Computer &amp; Phone Setup</a><a href="#services" data-f="home">Wi-Fi &amp; Network Fixes</a><a href="#services" data-f="home">Laptop Screen Replacement</a><a href="#services" data-f="home">Smart TV &amp; Home Device Setup</a><a href="#services" data-f="home">Tech Help &amp; Lessons for Seniors</a><a href="#services" data-f="home">Operating System Upgrades</a><a href="#services" data-f="home">Printer Configuration</a></div><div><h3>Data &amp; cloud</h3><a href="#services" data-f="data">Data Recovery</a><a href="#services" data-f="data">Data Transfer</a><a href="#services" data-f="data">Mailbox Migration &amp; Email</a><a href="#services" data-f="data">Cloud Services Setup &amp; Support</a></div><div><h3>Business IT</h3><a href="#services" data-f="biz">Monthly Business Support</a><a href="#services" data-f="biz">Cyber Security Health Check</a><a href="#services" data-f="biz">Point of Sale (POS) Setup</a><a href="#services" data-f="biz">Endpoint Device Management</a><a href="#services" data-f="biz">Software Selection &amp; Advisory</a><a href="#services" data-f="biz">License Cost Assessment</a></div></div></div>
+    <a href="#business">For business</a>
     <a href="#how">How it works</a>
     <a href="#about">About &amp; reviews</a>
     <a href="#faq">FAQ</a>
   </nav>
   <a class="hd-tel" href="tel:7785573669"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>(778) 557-3669</a>
-  <a class="btn-primary" href="#contact">Book a visit</a>
+  <a class="btn-primary" href="#contact">Get help</a>
   <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
 </div></header>
 
@@ -336,7 +374,7 @@
 </div></section>
 
 <div class="proof"><ul class="wrap">
-  <li><b>20+</b> years experience</li><li><b>$70</b> per hour, flat</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>No callout charge</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Windows &amp; Mac</li>
+  <li><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg>Windows &amp; Mac</li><li><svg class="i" aria-hidden="true"><use href="#i-remote"/></svg>In person or remote</li><li><svg class="i" aria-hidden="true"><use href="#i-brief"/></svg>Home &amp; business</li><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>Evenings &amp; weekends</li>
 </ul></div>
 
 <section class="svc" id="services"><div class="wrap">
@@ -344,24 +382,41 @@
     <div><div class="lbl">Services</div><h2>Find what you need, fast.</h2><p class="lead">Pick a category, or ask about anything not listed.</p></div>
     <div class="tabs" role="group" aria-label="Filter services"><button class="tab" type="button" data-f="all" aria-pressed="true">All services</button><button class="tab" type="button" data-f="home" aria-pressed="false">Home &amp; repairs</button><button class="tab" type="button" data-f="data" aria-pressed="false">Data &amp; cloud</button><button class="tab" type="button" data-f="biz" aria-pressed="false">Business IT</button></div>
   </div>
-  <div class="grid">
-      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-bug"/></svg></span><h3>Virus Detection &amp; Removal</h3></div><p>Full detection and removal for Windows or Mac. Get your device safe and clean again.</p><span class="tag">Home &amp; repairs</span><a class="ask" href="#contact" data-svc="Virus Detection &amp; Removal">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Virus Detection &amp; Removal)</span></a></article>
-      <article class="card" data-c="home biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-remote"/></svg></span><h3>Remote Support</h3></div><p>Many software, email and setup problems can be fixed over a remote connection, with no visit needed.</p><span class="tag">Home &amp; repairs · Business IT</span><a class="ask" href="#contact" data-svc="Remote Support">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Remote Support)</span></a></article>
-      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg></span><h3>Operating System Upgrades</h3></div><p>Stay secure and up to date. All devices upgraded to their latest supported OS version.</p><span class="tag">Home &amp; repairs</span><a class="ask" href="#contact" data-svc="Operating System Upgrades">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Operating System Upgrades)</span></a></article>
-      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-laptop"/></svg></span><h3>Laptop Screen Replacement</h3></div><p>Cracked or dead screens fixed across a variety of laptop makes and models.</p><span class="tag">Home &amp; repairs</span><a class="ask" href="#contact" data-svc="Laptop Screen Replacement">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Laptop Screen Replacement)</span></a></article>
-      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-printer"/></svg></span><h3>Printer Configuration</h3></div><p>Printer issues or new printer installation? Get in touch to discuss your setup.</p><span class="tag">Home &amp; repairs</span><a class="ask" href="#contact" data-svc="Printer Configuration">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Printer Configuration)</span></a></article>
-      <article class="card" data-c="data"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-drive"/></svg></span><h3>Data Recovery</h3></div><p>Recovery services for hard disks, memory cards, and more, when it matters most.</p><span class="tag">Data &amp; cloud</span><a class="ask" href="#contact" data-svc="Data Recovery">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Data Recovery)</span></a></article>
-      <article class="card" data-c="data"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-upload"/></svg></span><h3>Data Transfer</h3></div><p>Full transfer to cloud and/or removable media. Bespoke service tailored to your needs.</p><span class="tag">Data &amp; cloud</span><a class="ask" href="#contact" data-svc="Data Transfer">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Data Transfer)</span></a></article>
-      <article class="card" data-c="data"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span><h3>Mailbox Migration &amp; Email</h3></div><p>Migrations, delivery fixes, and professional email setup across M365 and Google Workspace.</p><span class="tag">Data &amp; cloud</span><a class="ask" href="#contact" data-svc="Mailbox Migration &amp; Email">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Mailbox Migration &amp; Email)</span></a></article>
-      <article class="card" data-c="data"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-cloud"/></svg></span><h3>Cloud Services Setup &amp; Support</h3></div><p>Move to the cloud with confidence: M365, Google Workspace, backup solutions and more.</p><span class="tag">Data &amp; cloud</span><a class="ask" href="#contact" data-svc="Cloud Services Setup &amp; Support">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Cloud Services Setup &amp; Support)</span></a></article>
-      <article class="card" data-c="biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg></span><h3>Monthly Business Support</h3></div><p>Ongoing IT support for your business on a monthly retainer. Get in touch to talk about a plan that fits.</p><span class="tag">Business IT</span><a class="ask" href="#contact" data-svc="Monthly Business Support">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Monthly Business Support)</span></a></article>
-      <article class="card" data-c="biz home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Cyber Security Health Check</h3></div><p>Secure your home or business with a full cyber health check and actionable plan.</p><span class="tag">Business IT · Home &amp; repairs</span><a class="ask" href="#contact" data-svc="Cyber Security Health Check">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Cyber Security Health Check)</span></a></article>
-      <article class="card" data-c="biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-pos"/></svg></span><h3>Point of Sale (POS) Setup</h3></div><p>Set up and configure POS systems for shops, cafes and market stalls, including card readers, receipt printers and inventory.</p><span class="tag">Business IT</span><a class="ask" href="#contact" data-svc="Point of Sale (POS) Setup">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Point of Sale (POS) Setup)</span></a></article>
-      <article class="card" data-c="biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-mobile"/></svg></span><h3>Endpoint Device Management</h3></div><p>iPads, corporate phones, tablets: full setup so your devices are secure from day one.</p><span class="tag">Business IT</span><a class="ask" href="#contact" data-svc="Endpoint Device Management">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Endpoint Device Management)</span></a></article>
-      <article class="card" data-c="biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-compass"/></svg></span><h3>Software Selection &amp; Advisory</h3></div><p>I assess your business needs and recommend the right tools without overspending.</p><span class="tag">Business IT</span><a class="ask" href="#contact" data-svc="Software Selection &amp; Advisory">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Software Selection &amp; Advisory)</span></a></article>
-      <article class="card" data-c="biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg></span><h3>License Cost Assessment</h3></div><p>I audit your software licensing, identify overlap, and show you how to save money.</p><span class="tag">Business IT</span><a class="ask" href="#contact" data-svc="License Cost Assessment">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (License Cost Assessment)</span></a></article>
+  <div class="grid" id="svc-grid">
+      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-bug"/></svg></span><h3>Virus Detection &amp; Removal</h3></div><p>Full detection and removal for Windows or Mac. Get your device safe and clean again.</p><a class="ask" href="#contact" data-svc="Virus Detection &amp; Removal">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Virus Detection &amp; Removal)</span></a></article>
+      <article class="card" data-c="home biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-remote"/></svg></span><h3>Remote Support</h3></div><p>Many software, email and setup problems can be fixed over a remote connection, with no visit needed.</p><a class="ask" href="#contact" data-svc="Remote Support">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Remote Support)</span></a></article>
+      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-setup"/></svg></span><h3>New Computer &amp; Phone Setup</h3></div><p>Get your new computer, laptop or phone set up properly, with your files, email and apps moved across.</p><a class="ask" href="#contact" data-svc="New Computer &amp; Phone Setup">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (New Computer &amp; Phone Setup)</span></a></article>
+      <article class="card" data-c="data"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-drive"/></svg></span><h3>Data Recovery</h3></div><p>Recovery services for hard disks, memory cards, and more, when it matters most.</p><a class="ask" href="#contact" data-svc="Data Recovery">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Data Recovery)</span></a></article>
+      <article class="card" data-c="home biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-wifi"/></svg></span><h3>Wi-Fi &amp; Network Fixes</h3></div><p>Slow or patchy Wi-Fi, dropped connections or a new router. I find the problem and get you reliably online.</p><a class="ask" href="#contact" data-svc="Wi-Fi &amp; Network Fixes">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Wi-Fi &amp; Network Fixes)</span></a></article>
+      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-laptop"/></svg></span><h3>Laptop Screen Replacement</h3></div><p>Cracked or dead screens fixed across a variety of laptop makes and models.</p><a class="ask" href="#contact" data-svc="Laptop Screen Replacement">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Laptop Screen Replacement)</span></a></article>
+      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-tv"/></svg></span><h3>Smart TV &amp; Home Device Setup</h3></div><p>Smart TVs, streaming boxes, smart speakers and printers set up and connected to your network.</p><a class="ask" href="#contact" data-svc="Smart TV &amp; Home Device Setup">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Smart TV &amp; Home Device Setup)</span></a></article>
+      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></span><h3>Tech Help &amp; Lessons for Seniors</h3></div><p>Patient, one-on-one help at your pace, from email and video calls to staying safe online.</p><a class="ask" href="#contact" data-svc="Tech Help &amp; Lessons for Seniors">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Tech Help &amp; Lessons for Seniors)</span></a></article>
+      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg></span><h3>Operating System Upgrades</h3></div><p>Stay secure and up to date. All devices upgraded to their latest supported OS version.</p><a class="ask" href="#contact" data-svc="Operating System Upgrades">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Operating System Upgrades)</span></a></article>
+      <article class="card" data-c="home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-printer"/></svg></span><h3>Printer Configuration</h3></div><p>Printer issues or new printer installation? Get in touch to discuss your setup.</p><a class="ask" href="#contact" data-svc="Printer Configuration">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Printer Configuration)</span></a></article>
+      <article class="card" data-c="data"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-upload"/></svg></span><h3>Data Transfer</h3></div><p>Full transfer to cloud and/or removable media. Bespoke service tailored to your needs.</p><a class="ask" href="#contact" data-svc="Data Transfer">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Data Transfer)</span></a></article>
+      <article class="card" data-c="data biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span><h3>Mailbox Migration &amp; Email</h3></div><p>Migrations, delivery fixes, and professional email setup across M365 and Google Workspace.</p><a class="ask" href="#contact" data-svc="Mailbox Migration &amp; Email">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Mailbox Migration &amp; Email)</span></a></article>
+      <article class="card" data-c="data biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-cloud"/></svg></span><h3>Cloud Services Setup &amp; Support</h3></div><p>Move to the cloud with confidence: M365, Google Workspace, backup solutions and more.</p><a class="ask" href="#contact" data-svc="Cloud Services Setup &amp; Support">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Cloud Services Setup &amp; Support)</span></a></article>
+      <article class="card" data-c="biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg></span><h3>Monthly Business Support</h3></div><p>Ongoing IT support for your business on a monthly retainer. Get in touch to talk about a plan that fits.</p><a class="ask" href="#contact" data-svc="Monthly Business Support">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Monthly Business Support)</span></a></article>
+      <article class="card" data-c="biz home"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Cyber Security Health Check</h3></div><p>Secure your home or business with a full cyber health check and actionable plan.</p><a class="ask" href="#contact" data-svc="Cyber Security Health Check">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Cyber Security Health Check)</span></a></article>
+      <article class="card" data-c="biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-pos"/></svg></span><h3>Point of Sale (POS) Setup</h3></div><p>Set up and configure POS systems for shops, cafes and market stalls, including card readers, receipt printers and inventory.</p><a class="ask" href="#contact" data-svc="Point of Sale (POS) Setup">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Point of Sale (POS) Setup)</span></a></article>
+      <article class="card" data-c="biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-mobile"/></svg></span><h3>Endpoint Device Management</h3></div><p>iPads, corporate phones, tablets: full setup so your devices are secure from day one.</p><a class="ask" href="#contact" data-svc="Endpoint Device Management">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Endpoint Device Management)</span></a></article>
+      <article class="card" data-c="biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-compass"/></svg></span><h3>Software Selection &amp; Advisory</h3></div><p>I assess your business needs and recommend the right tools without overspending.</p><a class="ask" href="#contact" data-svc="Software Selection &amp; Advisory">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (Software Selection &amp; Advisory)</span></a></article>
+      <article class="card" data-c="biz"><div class="top"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg></span><h3>License Cost Assessment</h3></div><p>I audit your software licensing, identify overlap, and show you how to save money.</p><a class="ask" href="#contact" data-svc="License Cost Assessment">Ask about this<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (License Cost Assessment)</span></a></article>
   </div>
+  <button class="btn line show-all" type="button" id="show-all" hidden>Show all 19 services<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></button>
   <p class="more">Not sure which one fits? <a href="#contact">Just describe the problem</a> and I'll tell you.</p>
+</div></section>
+
+<section class="biz" id="business"><div class="wrap bizg">
+  <div><div class="lbl">For businesses</div><h2>IT support that keeps your business running.</h2>
+    <p class="lead">From shops and market stalls to small offices. One local person who knows your setup, without the big-company price tag.</p>
+    <a class="btn-primary" href="#contact" data-svc="Monthly Business Support">Talk about your business<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  <ul class="biz-list">
+    <li><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg></span><div><h3>Monthly support</h3><p>Ongoing help on a monthly retainer, so problems get fixed fast.</p></div></li>
+    <li><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-pos"/></svg></span><div><h3>POS setup</h3><p>Card readers, receipt printers and inventory, ready for trading.</p></div></li>
+    <li><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span><div><h3>Microsoft 365 &amp; email</h3><p>Setup, migration and support for M365 and Google Workspace.</p></div></li>
+    <li><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><div><h3>Security &amp; devices</h3><p>Cyber health checks and company phones and tablets set up securely.</p></div></li>
+  </ul>
 </div></section>
 
 <section id="how"><div class="wrap">
@@ -372,8 +427,8 @@
     <li class="step"><div class="n" aria-hidden="true">3</div><h3>Pay only if it's fixed</h3><p>$70/hr with no callout charge. If I can't fix it, you don't pay a penny.</p></li>
   </ol>
   <div class="price"><div class="rate">$70<small>/hr</small></div>
-    <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>No callout or travel charge</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>No fix, no fee</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Pay by cash or e-transfer</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>No jargon, no upselling</li></ul>
-    <a class="btn-primary" href="#contact">Book a visit</a></div>
+    <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>No callout or travel charge</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>No fix, no fee</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Cash or e-transfer</li></ul>
+    <a class="btn-primary" href="#contact">Get help</a></div>
 </div></section>
 
 <section class="ab" id="about"><div class="wrap abg">
@@ -410,12 +465,13 @@
 <section class="ct" id="contact"><div class="wrap ctg">
   <div><div class="lbl">Get in touch</div><h2>Ready to get started?</h2><p class="lead">Call, text or send a message and I'll get back to you promptly. Outside my hours, leave a message and I'll reply as soon as I'm back. No obligation, just helpful advice.</p>
     <div class="qc">
-      <a href="tel:7785573669"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Phone</small>(778) 557-3669</span></a>
-      <a href="sms:7785573669"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-sms"/></svg></span><span><small>Text</small>(778) 557-3669</span></a>
+      <div class="qc-call"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Call or text</small><a href="tel:7785573669">(778) 557-3669</a></span><span class="qc-btns"><a class="mini" href="tel:7785573669">Call</a><a class="mini" href="sms:7785573669">Text</a></span></div>
       <a href="mailto:support@jmrcomputerservices.ca"><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span><span><small>Email</small>support@jmrcomputerservices.ca</span></a>
-      <div><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><span><small>Service area</small>Cobble Hill to Victoria, BC</span></div>
-      <div><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg></span><span><small>Hours</small>Mon–Fri 5 pm – 10 pm · Sat &amp; Sun open 24 hours</span></div>
-      <div><span class="ib"><svg class="i" aria-hidden="true"><use href="#i-cash"/></svg></span><span><small>Payment</small>Cash or e-transfer · No travel charge</span></div>
+      <div class="qc-info">
+        <p><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span><b>Hours</b>Mon–Fri 5 pm – 10 pm · Sat &amp; Sun open 24 hours</span></p>
+        <p><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Area</b>Cobble Hill to Victoria, BC</span></p>
+        <p><svg class="i" aria-hidden="true"><use href="#i-cash"/></svg><span><b>Payment</b>Cash or e-transfer · No travel charge</span></p>
+      </div>
     </div>
   </div>
   <div class="contact-form">
@@ -434,14 +490,18 @@
         <select id="f-service" name="service">
             <option value="">Select a service</option>
             <option>Virus Detection &amp; Removal</option>
-            <option>Operating System Upgrades</option>
-            <option>Laptop Screen Replacement</option>
-            <option>Printer Configuration</option>
+            <option>Remote Support</option>
+            <option>New Computer &amp; Phone Setup</option>
             <option>Data Recovery</option>
+            <option>Wi-Fi &amp; Network Fixes</option>
+            <option>Laptop Screen Replacement</option>
+            <option>Smart TV &amp; Home Device Setup</option>
+            <option>Tech Help &amp; Lessons for Seniors</option>
+            <option>Operating System Upgrades</option>
+            <option>Printer Configuration</option>
             <option>Data Transfer</option>
             <option>Mailbox Migration &amp; Email</option>
             <option>Cloud Services Setup &amp; Support</option>
-            <option>Remote Support</option>
             <option>Monthly Business Support</option>
             <option>Cyber Security Health Check</option>
             <option>Point of Sale (POS) Setup</option>
@@ -460,7 +520,7 @@
 <footer><div class="wrap">
   <div class="f-brand"><img src="images/logo.svg" alt="JMR Computer Services" width="36" height="36"/><span>© <span id="year">2026</span> JMR Computer Services · Cobble Hill to Victoria, BC</span></div>
   <ul class="f-links">
-    <li><a href="#services">Services</a></li><li><a href="#how">Pricing</a></li><li><a href="#about">Reviews</a></li><li><a href="#faq">FAQ</a></li>
+    <li><a href="#services">Services</a></li><li><a href="#business">Business</a></li><li><a href="#how">Pricing</a></li><li><a href="#about">Reviews</a></li><li><a href="#faq">FAQ</a></li>
     <li><a href="https://www.google.com/maps/place/?q=place_id:ChIJUdLCkcICpo0RgU-ih3qDW94" target="_blank" rel="noopener">Google profile</a></li>
     <li><a href="https://www.facebook.com/jmrcomputerservicesBC/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
   </ul>
@@ -469,7 +529,7 @@
 <div class="call-bar">
   <a href="tel:7785573669" class="btn g"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
   <a href="sms:7785573669" class="btn g"><svg class="i" aria-hidden="true"><use href="#i-sms"/></svg>Text</a>
-  <a href="#contact" class="btn p">Book a visit</a>
+  <a href="#contact" class="btn p">Get help</a>
 </div>
 
 <script src="js/main.js"></script>
