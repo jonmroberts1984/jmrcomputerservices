@@ -53,5 +53,27 @@
     }catch(err){btn.textContent='Something went wrong, try again';btn.disabled=false;}
   });}
 
+  // Open / closed indicator (hours: Mon-Fri 5-10 pm, Sat & Sun 24 hours, Pacific time)
+  const st=$('open-status');
+  if(st){
+    try{
+      const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Vancouver',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+      const day=parts.find(x=>x.type==='weekday').value,hr=+parts.find(x=>x.type==='hour').value%24;
+      const weekend=day==='Sat'||day==='Sun';
+      const open=weekend||(hr>=17&&hr<22);
+      let txt='Open now';
+      if(!open){
+        if(hr<17)txt='Closed now · opens today at 5 pm';
+        else if(day==='Fri')txt='Closed now · opens at midnight';
+        else txt='Closed now · opens tomorrow at 5 pm';
+      }
+      $('open-text').textContent=txt;
+      st.classList.toggle('open',open);
+      st.hidden=false;
+      const rows=document.querySelectorAll('.hours li');
+      if(rows.length===2)rows[weekend?1:0].classList.add('today');
+    }catch(err){}
+  }
+
   const yr=$('year');if(yr)yr.textContent=new Date().getFullYear();
 })();
