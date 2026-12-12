@@ -133,10 +133,13 @@ h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800}
 .tab:hover{color:var(--navy)}
 .tab[aria-pressed=true]{background:var(--navy);color:var(--white)}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.grid.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,box-shadow .2s,border-color .2s}
 .card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(26,37,69,.1);border-color:#E9C9BA}
 .card .top{display:flex;gap:12px;align-items:center}
 .card h3{font-size:1.08rem}
+.card h3 a{color:inherit}
+.card h3 a:hover{color:var(--coral);text-decoration:underline}
 .card p{color:var(--muted);font-size:.97rem;flex:1}
 .card .tag{font-size:.78rem;font-weight:700;color:var(--muted);background:var(--cream);border-radius:999px;padding:.15rem .6rem;align-self:flex-start}
 .ask{font-weight:700;color:var(--coral);display:flex;gap:.35rem;align-items:center;font-size:.95rem;transition:gap .2s}
@@ -278,7 +281,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 20px;flex-wrap:
   .hg,.abg,.ctg,.bizg{grid-template-columns:1fr;gap:28px}
   .hero-copy{padding-bottom:0}
   .reach{margin-bottom:40px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid,.grid.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
   .proof ul{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:600px){
@@ -288,7 +291,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 20px;flex-wrap:
   .hero{padding-top:36px}
   .hero-copy{padding-bottom:40px}
   .chip{flex-direction:column;align-items:flex-start;font-size:.9rem;gap:.5rem}
-  .grid,.sg,.row,.biz-list,.faq-grid{grid-template-columns:1fr}
+  .grid,.grid.g4,.sg,.row,.biz-list,.faq-grid{grid-template-columns:1fr}
   .proof li{justify-content:flex-start;font-size:.9rem}
   .card .tag{display:none}
   .reach{padding:20px}.reach-btns{grid-template-columns:1fr}.perks{display:none}
