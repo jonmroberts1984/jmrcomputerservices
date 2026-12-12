@@ -167,14 +167,21 @@ h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800}
 .areas li{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.25rem .75rem;font-size:.88rem;color:var(--on-dark-2)}
 
 /* FAQ */
-.fq{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}
-.fq .lead a{color:var(--coral);font-weight:700}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:700;display:flex;justify-content:space-between;gap:12px;font-size:1.02rem}
+.faq{background:var(--white)}
+.faq-head{display:flex;justify-content:space-between;align-items:end;gap:12px 24px;flex-wrap:wrap;margin-bottom:28px}
+.faq-head .lead{margin:0}
+.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+details{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:border-color .2s}
+details:hover,details[open]{border-color:#E9C9BA}
+summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:1.02rem}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--coral);font-size:1.4rem;line-height:1}
+summary::after{content:"+";color:var(--coral);font-size:1.4rem;line-height:1;flex:none}
 details[open] summary::after{content:"–"}
 details p{color:var(--muted);padding-bottom:16px}
+.faq-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--navy);color:var(--white);border-radius:12px;padding:12px 12px 12px 18px}
+.faq-cta b{display:block;font-family:var(--head)}
+.faq-cta span{font-size:.9rem;color:var(--on-dark)}
+.faq-cta .btn-primary{min-height:42px;white-space:nowrap}
 
 /* Contact */
 .ct{background:var(--cream)}
@@ -224,7 +231,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 20px;flex-wrap:
   .site-header.open .mega h3{color:var(--amber)}
   .site-header.open .mega a{color:#D6DBEA}
   .site-header.open .mega a:hover{background:rgba(255,255,255,.08);color:var(--white)}
-  .hg,.abg,.fq,.ctg,.bizg{grid-template-columns:1fr;gap:28px}
+  .hg,.abg,.ctg,.bizg{grid-template-columns:1fr;gap:28px}
   .hero-copy{padding-bottom:0}
   .reach{margin-bottom:40px}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -237,7 +244,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 20px;flex-wrap:
   .hero{padding-top:36px}
   .hero-copy{padding-bottom:40px}
   .chip{flex-direction:column;align-items:flex-start;font-size:.9rem;gap:.5rem}
-  .grid,.sg,.row,.biz-list{grid-template-columns:1fr}
+  .grid,.sg,.row,.biz-list,.faq-grid{grid-template-columns:1fr}
   .proof li{justify-content:flex-start;font-size:.9rem}
   .card .tag{display:none}
   .reach{padding:20px}.reach-btns{grid-template-columns:1fr}.perks{display:none}
