@@ -3,6 +3,9 @@
 
 [build]
   publish = "."
+  # Always build and publish pushes to main. "exit 1" tells Netlify not to skip.
+  # This overrides any "Ignore builds" command set in the Netlify UI.
+  ignore = "exit 1"
 
 # Security headers (matches what the live site was sending)
 [[headers]]
