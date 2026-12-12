@@ -25,10 +25,17 @@
   // Service filter (tabs, hero chips and dropdown group links)
   const cards=document.querySelectorAll('.card');
   const tabs=document.querySelectorAll('.tab');
+  const grid=$('svc-grid'),showAll=$('show-all');
+  let expanded=false;
   function filter(f){
     tabs.forEach(t=>t.setAttribute('aria-pressed',t.dataset.f===f?'true':'false'));
     cards.forEach(c=>{c.hidden=f!=='all'&&!c.dataset.c.split(' ').includes(f);});
+    const collapse=f==='all'&&!expanded&&cards.length>6;
+    if(grid)grid.classList.toggle('collapsed',collapse);
+    if(showAll)showAll.hidden=!collapse;
   }
+  if(showAll)showAll.addEventListener('click',()=>{expanded=true;filter('all');const c=cards[6];if(c){c.setAttribute('tabindex','-1');c.focus({preventScroll:true});}});
+  filter('all');
   document.addEventListener('click',e=>{
     const f=e.target.closest('[data-f]');
     if(f){
