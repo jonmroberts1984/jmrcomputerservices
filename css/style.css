@@ -214,6 +214,10 @@ h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800}
 .ab .facts b{color:var(--coral)}
 .ab .facts span{color:var(--muted)}
 .ab-side h3{font-size:1.05rem;margin-top:28px}
+.li-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:700;color:var(--navy)}
+.li-link svg{width:20px;height:20px;fill:#0A66C2}
+.li-link:hover{color:var(--coral)}
+.biz-why-lead{max-width:46em;margin:12px 0 26px}
 .ab .areas{margin-top:12px}
 .ab .areas li{border-color:var(--line);color:var(--text);background:var(--white)}
 .ab .areas li:has(a){border-color:var(--amber)}
