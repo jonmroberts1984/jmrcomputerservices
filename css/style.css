@@ -48,6 +48,7 @@ a{color:inherit;text-decoration:none}
 .dd::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
 .dd.open .mega{display:grid}
 @media(hover:hover) and (min-width:961px){.dd:hover .mega{display:grid}}
+.mega-areas{width:560px}
 .mega h3{font:700 .8rem var(--body);color:var(--coral);margin:0 0 .4rem .5rem}
 .mega a{display:block;padding:.35rem .5rem;border-radius:6px;font-size:.92rem;font-weight:500}
 .mega a:hover{background:var(--cream);color:var(--coral)}
@@ -166,6 +167,8 @@ h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800}
 .biz-list li{display:flex;gap:14px;align-items:flex-start;padding:20px;border-radius:var(--radius);background:var(--navy);color:var(--white)}
 .biz-list .ib{background:rgba(245,166,35,.16);color:var(--amber)}
 .biz-list h3{font-size:1.05rem;margin-bottom:4px}
+.biz-list h3 a{color:inherit}
+.biz-list h3 a:hover{color:var(--amber);text-decoration:underline}
 .biz-list p{color:var(--on-dark);font-size:.94rem}
 
 /* How it works + price */
@@ -301,3 +304,5 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 20px;flex-wrap:
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media (max-width:600px){.book{padding:18px 12px}.book-sec{padding:20px 0 40px}.book-hero{padding:28px 0 26px}.book iframe{height:860px}.book-head .btn{width:100%;justify-content:center}}
+.biz-why+.partner{margin-top:16px}
+.bizg .hero-btns{margin-top:22px}.bizg .hero-btns .btn-primary{margin-top:0}

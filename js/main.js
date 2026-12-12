@@ -3,22 +3,20 @@
   const $=id=>document.getElementById(id);
   const header=document.querySelector('.site-header');
   const burger=$('burger');
-  const dd=document.querySelector('.dd');
-  const ddBtn=dd&&dd.querySelector('button');
+  const dds=[...document.querySelectorAll('.dd')];
 
   // Mobile menu
   const setMenu=open=>{header.classList.toggle('open',open);burger.setAttribute('aria-expanded',open?'true':'false');};
   if(burger)burger.addEventListener('click',()=>setMenu(!header.classList.contains('open')));
 
-  // Services dropdown (click / keyboard; hover handled in CSS on desktop)
-  const setDd=open=>{dd.classList.toggle('open',open);ddBtn.setAttribute('aria-expanded',open?'true':'false');};
-  if(ddBtn){
-    ddBtn.addEventListener('click',()=>setDd(!dd.classList.contains('open')));
-    document.addEventListener('click',e=>{if(!dd.contains(e.target))setDd(false);});
-  }
+  // Dropdowns (click / keyboard; hover handled in CSS on desktop)
+  const setDd=(d,open)=>{d.classList.toggle('open',open);d.querySelector('button').setAttribute('aria-expanded',open?'true':'false');};
+  dds.forEach(d=>d.querySelector('button').addEventListener('click',()=>{const o=!d.classList.contains('open');dds.forEach(x=>setDd(x,false));setDd(d,o);}));
+  document.addEventListener('click',e=>{dds.forEach(d=>{if(!d.contains(e.target))setDd(d,false);});});
   document.addEventListener('keydown',e=>{
     if(e.key!=='Escape')return;
-    if(dd&&dd.classList.contains('open')){setDd(false);ddBtn.focus();}
+    const open=dds.find(d=>d.classList.contains('open'));
+    if(open){setDd(open,false);open.querySelector('button').focus();}
     else if(header.classList.contains('open')){setMenu(false);burger.focus();}
   });
 
@@ -44,7 +42,7 @@
     }
     const a=e.target.closest('[data-svc]');
     if(a){const sel=$('f-service');sel.value=a.dataset.svc;}
-    if(e.target.closest('.main-nav a')){setMenu(false);if(dd)setDd(false);}
+    if(e.target.closest('.main-nav a')){setMenu(false);dds.forEach(d=>setDd(d,false));}
   });
 
   // Contact form (Netlify Forms, with inline success message)
