@@ -93,4 +93,4 @@
 })();
 
 // Reviews slider
-document.querySelectorAll('.revs').forEach(function(r){var t=r.querySelector('.rev-track');if(!t)return;r.querySelectorAll('.rev-btn').forEach(function(b){b.addEventListener('click',function(){var d=+b.dataset.dir,w=t.clientWidth+14,max=t.scrollWidth-t.clientWidth,x=t.scrollLeft+d*w;if(x>max+5)x=0;else if(x<-5)x=max;t.scrollTo({left:x});});});});
+document.querySelectorAll('.rev-track').forEach(function(t){var r=t.closest('section')||document;r.querySelectorAll('.rev-btn').forEach(function(b){b.addEventListener('click',function(){var d=+b.dataset.dir,w=t.clientWidth+14,max=t.scrollWidth-t.clientWidth,c=t.scrollLeft,x=c+d*w;if(x>max+5)x=c>=max-5?0:max;else if(x<-5)x=c<=5?max:0;t.scrollTo({left:x});});});});
